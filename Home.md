@@ -37,7 +37,7 @@ cd /c/projects/
 On GitHub, navigate to the main page of the repository, and under the repository name, click **Clone or download**.  In the Clone with HTTPs section, click to copy the clone URL for the repo.  Then execute the clone command within Git Bash by pasting the URL you copied after the git clone command, i.e:
 
 ```
-git clone https://github.com/nickdiorio/my-git-repo.git
+git clone https://github.com/nickdiorio/learning_cpp.git
 ```
 
 ### Pulling in remote changes
